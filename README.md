@@ -1,10 +1,7 @@
 # Cadastro de Aluno de Academia (LPII - Java)
 
 Aplicação desktop em Java Swing para cadastro de alunos de academia com persistência em **Microsoft SQL Server** e exibição dos dados da tela em formato **JSON**.
-Esse trabalho foi desenvolvido por:
-
-Guilherme Bertero
-Guilherme Francisco
+Esse trabalho foi desenvolvido por Guilherme Bertero e Guilherme Francisco.
 
 O vídeo de execução da aplicação está disponível em:
 
