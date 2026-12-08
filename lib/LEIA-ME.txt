@@ -1,0 +1,1 @@
+Coloque nesta pasta o arquivo .jar do driver JDBC do Microsoft SQL Server (ex.: mssql-jdbc-12.8.1.jre11.jar).
